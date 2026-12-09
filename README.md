@@ -18,6 +18,6 @@ Copy the "Writing style" section from CLAUDE.md.
 Paste it into the CLAUDE.md file of your own project.
 The same rules also work with other AI agents, such as Codex.
 
-##Credit
+## Credit
 The idea to use Simplified Technical English with AI models comes from Andrej Karpathy.
 
