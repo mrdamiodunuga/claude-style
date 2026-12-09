@@ -1,6 +1,5 @@
 # claude-style
 
-claude-style
 A CLAUDE.md file that makes Claude write in plain, simple English.
 
 Problem
